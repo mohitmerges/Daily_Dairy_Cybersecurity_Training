@@ -18,7 +18,7 @@ security, vulnerability assessment, web application
 security, ethical hacking concepts, and automated
 security analysis.
 
-As part of the industrial training, I worked on
+As part of my industrial training, I worked on
 LeakLens, a cybersecurity application designed to
 identify potentially exposed credentials, secret keys,
 sensitive information, and confidential metadata
@@ -28,9 +28,7 @@ within files and software projects.
 
 | Particular | Details |
 |---|---|
-| Student Name | Vishal |
-| Branch Roll Number | 2415310 |
-| University Roll Number | 2435214 |
+| Student Name | Mohit Kumar |
 | Branch | Computer Science and Engineering |
 | College | Guru Nanak Dev Engineering College, Ludhiana |
 | Organization | Novem Controls, Mohali |
@@ -39,6 +37,7 @@ within files and software projects.
 | Diary Period | 22 June 2026 – 5 August 2026 |
 | Working Days Covered | 33 |
 | Project Name | LeakLens |
+| GitHub | [mohitmerges](https://github.com/mohitmerges) |
 
 ## Training Objectives
 
@@ -142,6 +141,20 @@ exposure by combining automated secret detection,
 entropy analysis, metadata inspection, risk
 classification, and structured security reporting.
 
+## Project Links
+
+[![Source Code](https://img.shields.io/badge/GitHub-Source%20Code-black?style=for-the-badge&logo=github)](https://github.com/mohitmerges/LeakLens)
+
+[![Live Application](https://img.shields.io/badge/LeakLens-Live%20Application-blue?style=for-the-badge&logo=render)](https://leaklens-4pz4.onrender.com/)
+
+- **GitHub Repository:** [LeakLens Source Code](https://github.com/mohitmerges/LeakLens)
+- **Live Application:** [Open LeakLens](https://leaklens-4pz4.onrender.com/)
+- **Developer Profile:** [Mohit Kumar](https://github.com/mohitmerges)
+
+> Note: The live application is password protected.
+> Access credentials can be provided separately for
+> authorized academic evaluation.
+
 ## Problem Statement
 
 Developers and organizations may accidentally expose
@@ -189,6 +202,7 @@ shared or distributed.
 | ReportLab | PDF report generation |
 | Git | Version control |
 | GitHub | Repository management |
+| Render | Web application hosting |
 | Visual Studio Code | Development environment |
 
 ## System Architecture
@@ -218,11 +232,6 @@ flowchart TD
 | High | Potential passwords, API keys and authentication tokens |
 | Medium | Suspicious strings and sensitive configurations |
 | Low | Potentially sensitive metadata and minor observations |
-
-## Project Links
-
-- [LeakLens Source Code](YOUR_PROJECT_GITHUB_LINK)
-- [LeakLens Live Application](YOUR_LIVE_APPLICATION_LINK)
 
 ---
 
@@ -404,16 +413,32 @@ guarantee complete protection against data leakage.
 
 ## Author
 
-**Mohit Kumar**
+### Mohit Kumar
 
-Computer Science and Engineering
+**Branch:** Computer Science and Engineering
 
-Guru Nanak Dev Engineering College, Ludhiana
+**College:** Guru Nanak Dev Engineering College, Ludhiana
 
-Industrial Training – Cybersecurity
+**Domain:** Cybersecurity
 
-**GitHub:** [mohitmerges](https://github.com/mohitmerges)
+**Project:** LeakLens
+
+[![GitHub](https://img.shields.io/badge/GitHub-mohitmerges-black?style=for-the-badge&logo=github)](https://github.com/mohitmerges)
+
+**GitHub Profile:** https://github.com/mohitmerges
+
+**Project Repository:** https://github.com/mohitmerges/LeakLens
+
+**Live Application:** https://leaklens-4pz4.onrender.com/
 
 ---
 
-### Thank you for visiting this repository!
+<div align="center">
+
+### Thank you for visiting my repository!
+
+Developed by **Mohit Kumar**
+
+Cybersecurity Industrial Training 2026
+
+</div>
